@@ -10,9 +10,9 @@ With Controola, you will manage:
 Control your financial life with Controola.
 
 # Product Overview
-**FOR** people;
-**THAT** want to have control of their financial life;
-**THE** Controola is a app;
-**THAT** will make it possible to control your financial life in an agile and uncomplicated way;
-**IN COMPARISON** with other existing apps;
-**OUR PRODUCT** is all offline and designed to be as practical as possible.
+-**FOR** people;
+-**THAT** want to have control of their financial life;
+-**THE** Controola is a app;
+-**THAT** will make it possible to control your financial life in an agile and uncomplicated way;
+-**IN COMPARISON** with other existing apps;
+-**OUR PRODUCT** is all offline and designed to be as practical as possible.
